@@ -17,3 +17,6 @@
 
 - [ ] Не сделано и -
 [Текст ссылки](https://example.com)
+
+
+![Описание](https://example.com)
